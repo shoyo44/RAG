@@ -1,0 +1,6 @@
+fastmcp
+requests
+beautifulsoup4
+lxml
+googlesearch-python
+
